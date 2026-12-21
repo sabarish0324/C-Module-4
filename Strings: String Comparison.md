@@ -1,41 +1,54 @@
-# 🔠 Strings: String Comparison in C
+
+# 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
+
+This Python program demonstrates how to sort a dictionary:
+- Alphabetically by keys
+- Alphabetically by values
+
+---
 
 ## 🎯 Aim
-To write a C program that compares two strings character by character and checks whether they are the same.
+
+To write a Python program that sorts a dictionary's:
+- Keys in alphabetical order
+- Values in alphabetical order
+
+---
 
 ## 🧠 Algorithm
 
-1. **Start** the program.
-2. **Declare** two character arrays `c1` and `c2` of size 100 to store the strings.
-   - Also, declare:
-     - An integer `i` for indexing.
-     - An integer `flag` initialized to `0` to indicate whether strings are different.
-3. **Read** the first string `c1` using:
-   ```c
-   scanf("%[^\n]", c1);
-   This reads the entire line including spaces until newline.
+1. **Start the program.**
+2. **Define** a dictionary with key-value pairs.
+3. **Sort by Keys**:
+   - Use `sorted(dictionary.items())`
+   - Convert the result to a dictionary using `dict()`
+4. **Sort by Values**:
+   - Use `sorted(dictionary.items(), key=lambda item: item[1])`
+   - Convert the result to a dictionary using `dict()`
+5. **Display** the original and sorted dictionaries.
+6. **End the program.**
 
-4 Read the second string c2 using:
-  scanf("%s", c2);
-  This reads until the first whitespace character.
+---
 
-5. Compare characters at each index of c1 and c2:
+## 🧪Program
+```
+def dictionairy(): 
+    key_value = {}    
+    key_value[2] = 56       
+    key_value[1] = 2 
+    key_value[5] = 12 
+    key_value[4] = 24 
+    key_value[6] = 18      
+    key_value[3] = 323 
 
-6. Use a loop to check if characters at each position are equal.
+    print("Keys and Values sorted by the value") 
+    print(sorted(key_value.items(), key=lambda kv: (kv[1], kv[0])))
 
-7. If c1[i] != c2[i], set flag = 1.
+dictionairy()
 
-8. After comparison:
-
-If flag == 0, print Strings are same.
-
-9. Else, print Strings are not same.
-
-10. End the program.
-
-## Program
-Add code here
-
-## Output
+```
+## Sample Output
+<img width="913" height="125" alt="image" src="https://github.com/user-attachments/assets/88b528a4-b2f6-4a00-a352-36512ecd5253" />
 
 ## Result
+Thus, the program to sort a dictionary by keys and values in Python was executed successfully.
