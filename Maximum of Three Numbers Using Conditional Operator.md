@@ -1,23 +1,32 @@
-# # Maximum of Three Numbers Using Conditional Operator
-
-This repository contains a **C program** that determines the **maximum of three integer values** using the **conditional (ternary) operator**.
+# Classes and Objects in Python: Calculate the Area of a Circle
 
 ## 🎯 Aim
+To write a Python program that calculates the **area of a circle** based on the radius provided by the user. This program uses a class named `cse` and a method `mech` to perform the calculation.
 
-To write a C program that finds the maximum between three integers using the **conditional (ternary) operator**.
+## 🧠 Algorithm
+1. **Get user input**: Take the radius of the circle as input from the user.
+2. **Define the class**: Create a class named `cse`.
+3. **Define the method**: Inside the class, define the method `mech` to calculate the area of the circle using the formula:  
+   Area = pi *r^2 
+4. **Execute the program**: Create an object of the class and call the method with the radius value.
 
-## 📋 Algorithm
+## 🧾 Program
+```
+import math
 
-1. Declare integer variables: `a`, `b`, `c`, and `max`.
-2. Prompt the user to enter three integer values (`a`, `b`, `c`).
-3. Use nested ternary operators to calculate the maximum:
-   ```c
-   max = (a > b) ? (a > c ? a : c) : (b > c ? b : c);
-4. Display the maximum value.
+class cse:
+    def mech(self, r):
+        area = math.pi * r * r
+        print("Area of circle: {:.2f}".format(area))
 
-## Program
-Add code here
+radius = float(input())
+obj = cse()
+obj.mech(radius)
+```
 
 ## Output
+<img width="585" height="181" alt="image" src="https://github.com/user-attachments/assets/493f61ba-c0ed-421f-9a4d-46a207755231" />
+
 
 ## Result
+Thus, the program to calculate the area of a circle using Classes and Objects in Python was executed successfully.
