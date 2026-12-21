@@ -1,20 +1,30 @@
-# Strings: Check If Character Is an Alphabet Using ASCII and If-Else in C
-
-This repository contains a simple **C program** that checks whether the entered character is an **alphabet or not**, using **ASCII values** and an `if-else` statement.
+## Dictionary Operations in Python: Merging Two Dictionaries
 
 ## 🎯 Aim
+To write a Python program that merges **two dictionaries** and combines their key-value pairs.
 
-To write a C program that checks if an input character is an **alphabet** (either uppercase or lowercase) using **ASCII values** and `if-else` statements.
+## 🧠 Algorithm
+1. Define two dictionaries `dict1` and `dict2` with some key-value pairs.
+2. Define a function `merge()` that merges the two dictionaries using the `**` unpacking operator.
+   - The merged result will combine keys from both dictionaries. If a key exists in both, the value from `dict2` will overwrite that from `dict1`.
+3. Call the `merge()` function and print the merged dictionary.
 
-## 📋 Algorithm
+## 🧾 Program
+```
+dict1 = {'Ten': 10, 'Twenty': 20, 'Thirty': 30}
+dict2 = {'Thirty': 30, 'Fourty': 40, 'Fifty': 50}
 
-1. Declare a variable `ch` of type `char`.
-2. Read a character from the user.
-3. Use an `if-else` condition to check:
-   - If `ch` is between `'A'` and `'Z'` (ASCII 65–90), or
-   - If `ch` is between `'a'` and `'z'` (ASCII 97–122).
-4. If the condition is true, print `"Alphabet"`.
-5. Otherwise, print `"Not an Alphabet"`.
+def merge(dict1, dict2):
+    res = {**dict1, **dict2}
+    return res
 
-## 🧾 Sample Output
+dict3 = merge(dict1, dict2)
+print(dict3)
 
+```
+
+## Output
+<img width="944" height="105" alt="image" src="https://github.com/user-attachments/assets/1d4184ff-2471-4e1e-ab9c-f11e8662f80d" />
+
+## Result
+Thus, the program to merge two dictionaries in Python was executed successfully.
